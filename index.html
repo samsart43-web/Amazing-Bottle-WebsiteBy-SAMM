@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description"
+        content="Milton — Premium water bottles designed for your lifestyle. Discover the craftsmanship behind every sip.">
+    <title>Milton — Does This For You</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="cursor-glow" id="cursor-glow"></div>
+
+    <div class="preloader" id="preloader">
+        <div class="preloader__inner">
+            <div class="preloader__logo">MILTON</div>
+            <div class="preloader__bar">
+                <div class="preloader__fill" id="loader-progress"></div>
+            </div>
+            <div class="preloader__text">Website By: Samm</div>
+        </div>
+    </div>
+
+    <div class="global-progress" id="global-progress"></div>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- NAVIGATION HEADER                              -->
+    <!-- ══════════════════════════════════════════════ -->
+    <nav id="main-nav" class="nav">
+        <div class="nav__inner">
+            <a href="#" class="nav__logo" id="nav-logo">
+                <span class="nav__logo-text">Milton</span>
+                <span class="nav__logo-by">Website By: Samm</span>
+            </a>
+            <ul class="nav__links" id="nav-links">
+                <li><a href="#section-v1" class="nav__link" data-section="v1">Craft</a></li>
+                <li><a href="#section-v1-extra" class="nav__link" data-section="v1-extra">Philosophy</a></li>
+                <li><a href="#section-process" class="nav__link" data-section="process">Process</a></li>
+                <li><a href="#section-v2" class="nav__link" data-section="v2">Engineering</a></li>
+                <li><a href="#section-experience" class="nav__link" data-section="experience">Signatures</a></li>
+                <li><a href="#section-impact" class="nav__link" data-section="impact">Impact</a></li>
+                <li><a href="#section-v3" class="nav__link" data-section="v3">Anatomy</a></li>
+            </ul>
+            <button class="nav__hamburger" id="nav-hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <ul class="mobile-menu__links">
+            <li><a href="#section-v1" class="mobile-menu__link" data-section="v1">Craft</a></li>
+            <li><a href="#section-v1-extra" class="mobile-menu__link" data-section="v1-extra">Philosophy</a></li>
+            <li><a href="#section-process" class="mobile-menu__link" data-section="process">Process</a></li>
+            <li><a href="#section-v2" class="mobile-menu__link" data-section="v2">Engineering</a></li>
+            <li><a href="#section-experience" class="mobile-menu__link" data-section="experience">Signatures</a></li>
+            <li><a href="#section-impact" class="mobile-menu__link" data-section="impact">Impact</a></li>
+            <li><a href="#section-v3" class="mobile-menu__link" data-section="v3">Anatomy</a></li>
+        </ul>
+    </div>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- CANVAS (stays fixed, fills viewport)           -->
+    <!-- ══════════════════════════════════════════════ -->
+    <canvas id="frame-canvas"></canvas>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- SCROLL SPACER — drives the frame playback      -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="scroll-container" id="scroll-container">
+
+        <!-- ── SEQUENCE 1: Hero / Intro ─────────────── -->
+        <section class="section section--v1" id="section-v1" data-sequence="v1">
+            <div class="section__content section__content--hero">
+                <div class="hero-text" id="hero-text">
+                    <p class="hero-text__pre">Prestige Collection</p>
+                    <h1 class="hero-text__title">
+                        <span class="hero-text__line">Pure Craft.</span>
+                        <span class="hero-text__line hero-text__line--accent">Perfect Flow.</span>
+                    </h1>
+                    <p class="hero-text__sub">Engineered to elevate consistency.</p>
+                    <div class="hero-text__scroll-indicator" id="hero-scroll-hint">
+                        <div class="scroll-indicator__line"></div>
+                        <span class="scroll-indicator__label">Scroll to explore</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── NEW SECTION: Philosophy ──────────────── -->
+        <section class="section section--v1-extra" id="section-v1-extra" data-sequence="v1-extra">
+            <div class="section__content section__content--philosophy">
+                <div class="philosophy-bg-watermark">Website By: Samm</div>
+                <div class="philosophy-text" id="philosophy-text">
+                    <h2 class="philosophy-text__heading">Rethinking<br><em>Hydration</em></h2>
+                    <p class="philosophy-text__body">We believe the objects you carry should be as intentional as the places you go. Milton isn't just a bottle; it's a commitment to precision, sustainability, and the perfect flow of your day.</p>
+                    <div class="watermark-inline">Website By: Samm</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── NEW SECTION: Process ─────────────────── -->
+        <section class="section section--process" id="section-process" data-sequence="process">
+            <div class="section__content section__content--process">
+                <div class="process-text" id="process-text">
+                    <h2 class="process-text__heading">The <em>Art</em> of Flow</h2>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <span class="process-step__num">01</span>
+                            <h4 class="process-step__title">Forge</h4>
+                            <p class="process-step__desc">18/8 Stainless steel sculpted under intense heat.</p>
+                        </div>
+                        <div class="process-step">
+                            <span class="process-step__num">02</span>
+                            <h4 class="process-step__title">Polish</h4>
+                            <p class="process-step__desc">Refining the texture for a grip that feels like home.</p>
+                        </div>
+                    </div>
+                    <div class="watermark-process">Website By: Samm</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── SEQUENCE 2: Features ─────────────────── -->
+        <section class="section section--v2" id="section-v2" data-sequence="v2">
+            <div class="section__content section__content--features">
+
+                <!-- Title for V2 -->
+                <div class="features-title" id="features-title">
+                    <p class="features-title__label">Why Milton?</p>
+                    <h2 class="features-title__heading">Engineered for<br><em>Perfection</em></h2>
+                </div>
+
+                <!-- Left Column Features -->
+                <div class="features-col features-col--left" id="features-left">
+                    <div class="feature-card feature-card--1" id="feature-card-1">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z" />
+                                <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+                                <circle cx="9" cy="9" r="1" />
+                                <circle cx="15" cy="9" r="1" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">24hr Temperature Lock</h3>
+                        <p class="feature-card__desc">Double-wall vacuum insulation keeps your drinks cold for 24 hours
+                            and hot for 12 hours — no compromise.</p>
+                    </div>
+                    <div class="feature-card feature-card--2" id="feature-card-2">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Leak-Proof Seal</h3>
+                        <p class="feature-card__desc">Tested at extreme pressures. Throw it in your bag — not a single
+                            drop escapes.</p>
+                    </div>
+                </div>
+
+                <!-- Right Column Features -->
+                <div class="features-col features-col--right" id="features-right">
+                    <div class="feature-card feature-card--3" id="feature-card-3">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 3v18M3 12h18" />
+                                <circle cx="12" cy="12" r="10" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Premium Steel Body</h3>
+                        <p class="feature-card__desc">Crafted from 18/8 food-grade stainless steel. BPA-free,
+                            toxin-free, taste-free — pure hydration.</p>
+                    </div>
+                    <div class="feature-card feature-card--4" id="feature-card-4">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-card__title">Eco-Conscious</h3>
+                        <p class="feature-card__desc">One Milton bottle replaces 1,460 plastic bottles per year. Hydrate
+                            responsibly.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── NEW SECTION: Signatures ──────────────── -->
+        <section class="section section--experience" id="section-experience" data-sequence="experience">
+            <div class="section__content section__content--experience">
+                <div class="experience-grid" id="experience-grid">
+                    <div class="experience-item experience-item--large">
+                        <div class="experience-item__content">
+                            <h4 class="experience-item__label">Materials</h4>
+                            <h3 class="experience-item__title">Forged from integrity.</h3>
+                            <p class="experience-item__body">We use only medical-grade 316L stainless steel for our signature series. It's more than metal; it's a foundation for life.</p>
+                        </div>
+                    </div>
+                    <div class="experience-item experience-item--quote">
+                        <div class="experience-item__content">
+                            <h4 class="experience-item__label">Voices</h4>
+                            <p class="experience-item__quote">"The only bottle that actually keeps my ice solid through a 12-hour hike. Truly <em>remarkable engineering.</em>"</p>
+                            <span class="experience-item__author">— Elena V. / Explorer</span>
+                        </div>
+                    </div>
+                    <div class="experience-item experience-item--stat">
+                        <div class="experience-item__content">
+                            <span class="experience-item__val">0.05mm</span>
+                            <span class="experience-item__label">Tolerance mask</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="watermark-experience">Website By: Samm</div>
+            </div>
+        </section>
+
+        <!-- ── NEW SECTION: Impact ───────────────────── -->
+        <section class="section section--impact" id="section-impact" data-sequence="impact">
+            <div class="section__content section__content--impact">
+                <div class="impact-text" id="impact-text">
+                    <h2 class="impact-text__heading">Built for the <em>Planet</em></h2>
+                    <p class="impact-text__body">Every choice we make has a ripple effect. By choosing Milton, you're not just choosing quality; you're joining a movement to eliminate single-use plastic and preserve the purity of our waters for generations to come.</p>
+                    <div class="impact-stats">
+                        <div class="impact-stat">
+                            <span class="impact-stat__val">1,460</span>
+                            <span class="impact-stat__label">Bottles saved / year</span>
+                        </div>
+                    </div>
+                    <div class="watermark-impact">Website By: Samm</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── SEQUENCE 3: Components ───────────────── -->
+        <section class="section section--v3" id="section-v3" data-sequence="v3">
+            <div class="section__content section__content--components">
+                <div class="components-header">
+                    <h2 class="components-header__title" id="components-title">Precision Anatomy</h2>
+                </div>
+                <div class="watermark-footer-fixed">Website By: Samm</div>
+            </div>
+        </section>
+
+        <!-- ── NEW SECTION: Outro ────────────────────── -->
+        <section class="section section--outro" id="section-outro" data-sequence="outro">
+            <div class="section__content section__content--outro">
+                <div class="outro-text" id="outro-text">
+                    <h2 class="outro-text__heading">The Future of<br><em>Hydration</em></h2>
+                    <p class="outro-text__body">Experience the culmination of engineering and aesthetics. Join a thousands who have redefined their daily flow.</p>
+                    <div class="outro-links">
+                        <a href="#" class="outro-btn">Explore Collection</a>
+                        <a href="#" class="outro-btn outro-btn--outline">Our Story</a>
+                    </div>
+                </div>
+                <div class="watermark-footer-final">Website By: Samm</div>
+            </div>
+        </section>
+    </div><!-- /scroll-container -->
+
+    <div class="floating-watermark">Website By: Samm</div>
+    <div class="side-watermark">Built With Precision By Samm</div>
+
+    <!-- ══════════════════════════════════════════════ -->
+    <!-- PROGRESS BAR (bottom of viewport)              -->
+    <!-- ══════════════════════════════════════════════ -->
+    <div class="progress-bar" id="progress-bar">
+        <div class="progress-bar__fill" id="progress-fill"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
